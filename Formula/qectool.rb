@@ -1,22 +1,22 @@
 class Qectool < Formula
   desc "Flasher, AT terminal and UniLog tool for Quectel EigenComm modules"
   homepage "https://github.com/yuzhan-tech/qectool"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yuzhan-tech/qectool/releases/download/v0.1.0/qectool-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9ae1bbfc4de066e5bc349dd19404a5dc0e87b3bde5a003feb5fd3f84a89a312e"
+      url "https://github.com/yuzhan-tech/qectool/releases/download/v0.1.1/qectool-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "1f000e721b1500237a658e4428c719a530e3c516898b1249e3a6e54b82f064d8"
     else
-      url "https://github.com/yuzhan-tech/qectool/releases/download/v0.1.0/qectool-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1f5456c8442dd611f2d49500c9356bd72b2494fba870bed850d2915cf6a384bb"
+      url "https://github.com/yuzhan-tech/qectool/releases/download/v0.1.1/qectool-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "3d19de4a96b289f614b1d71f81b07665115958634b2a76116e77a193017dac06"
     end
   end
 
   on_linux do
-    url "https://github.com/yuzhan-tech/qectool/releases/download/v0.1.0/qectool-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "4dbea3474915dc84a8776910406af91bfe16bae3a444ca87299978c1a7a0cba2"
+    url "https://github.com/yuzhan-tech/qectool/releases/download/v0.1.1/qectool-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "a5abb63613da3544879aa4ee59340b6465c5ba5ac07a51504e71e898d782cc58"
   end
 
   def install
